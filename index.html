@@ -1,0 +1,684 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>ECOBOT | Asistente Ambiental</title>
+
+
+   <link rel="stylesheet" href="css/ style.css">
+   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+
+
+<div class="app">
+
+
+   <!-- MENÚ LATERAL -->
+   <aside class="sidebar" id="sidebar">
+
+
+       <div class="brand">
+           <div class="brand-logo">E✳</div>
+           <div>
+               <h2>ECOBOT</h2>
+               <small>INTELIGENCIA AMBIENTAL</small>
+           </div>
+       </div>
+
+
+       <p class="menu-title">MENÚ PRINCIPAL</p>
+
+
+       <nav>
+           <button class="nav-link active" data-page="inicio">⌂ <span>Inicio</span></button>
+           <button class="nav-link" data-page="clasificar">♻ <span>Clasificar residuos</span></button>
+           <button class="nav-link" data-page="retos">⚡ <span>Retos ecológicos</span></button>
+           <button class="nav-link" data-page="impacto">◈ <span>Mi impacto</span></button>
+           <button class="nav-link" data-page="responsable">◇ <span>IA responsable</span></button>
+       </nav>
+
+
+       <p class="menu-title preferences-title">PREFERENCIAS</p>
+
+
+       <nav>
+           <button class="nav-link" data-page="configuracion">⚙ <span>Configuración</span></button>
+       </nav>
+
+
+       <div class="sidebar-bottom">
+           <div class="planet-card">
+               <span>🌎</span>
+               <h3>Un planeta, muchas acciones.</h3>
+               <p>Pequeños cambios crean un futuro mejor.</p>
+           </div>
+
+
+           <div class="profile">
+               <div class="profile-avatar">E</div>
+               <div>
+                   <strong>Explorador ECO</strong>
+                   <small>Miembro ambiental</small>
+               </div>
+               <span class="online-dot"></span>
+           </div>
+       </div>
+
+
+   </aside>
+
+
+   <!-- CONTENIDO PRINCIPAL -->
+   <main class="main">
+
+
+       <header class="topbar">
+           <button id="mobileMenu" class="mobile-menu">☰</button>
+           <div class="breadcrumb">
+               PLATAFORMA <span>/</span> <strong id="pageName">INICIO</strong>
+           </div>
+           <div class="system-status">
+               <span class="online-dot"></span> SISTEMA ACTIVO
+           </div>
+       </header>
+
+
+       <div class="content">
+
+
+           <!-- INICIO -->
+           <section class="page active" id="page-inicio">
+
+
+               <div class="welcome">
+                   <div>
+                       <p class="eyebrow">TU ASISTENTE AMBIENTAL</p>
+                       <h1>HOLA, SOY <span>ECOBOT.</span></h1>
+                       <p>Pregúntame, aprende y convierte tus ideas en acciones por el planeta.</p>
+                   </div>
+                   <div class="status-badge">● LISTO PARA AYUDARTE</div>
+               </div>
+
+
+               <div class="assistant-layout">
+
+
+                 
+<!-- ROBOT ANIMADO -->
+<div class="robot-panel">
+
+
+   <div class="robot-glow"></div>
+   <div class="robot-orbit"></div>
+
+
+   <div class="robot">
+
+
+       <!-- ANTENA -->
+       <div class="antenna">
+           <span></span>
+       </div>
+
+
+       <!-- CABEZA -->
+       <div class="robot-head">
+           <div class="robot-ear left-ear"></div>
+           <div class="robot-ear right-ear"></div>
+
+
+           <div class="robot-face">
+               <span class="eye"></span>
+               <span class="eye"></span>
+               <span class="mouth"></span>
+           </div>
+       </div>
+
+
+       <!-- CUELLO -->
+       <div class="robot-neck"></div>
+
+
+       <!-- CUERPO -->
+       <div class="robot-body">
+
+
+           <div class="robot-chest">
+               <span>♻</span>
+               <small>ECO</small>
+           </div>
+
+
+           <!-- BRAZOS -->
+           <div class="arm left">
+               <div class="hand"></div>
+           </div>
+
+
+           <div class="arm right">
+               <div class="hand"></div>
+           </div>
+
+
+       </div>
+
+
+       <!-- PIERNAS -->
+       <div class="robot-legs">
+
+
+           <div class="robot-leg left-leg">
+               <div class="leg-joint"></div>
+               <div class="robot-foot"></div>
+           </div>
+
+
+           <div class="robot-leg right-leg">
+               <div class="leg-joint"></div>
+               <div class="robot-foot"></div>
+           </div>
+
+
+       </div>
+
+
+   </div>
+
+
+   <div class="robot-status">
+       <span class="online-dot"></span>
+       ECOBOT EN LÍNEA
+   </div>
+
+
+   <h2>Conectando ideas.</h2>
+   <p>Activando conciencia ambiental.</p>
+
+
+   <div class="floating-chip chip-one">♧ Eco tips</div>
+   <div class="floating-chip chip-two">⚡ Energía limpia</div>
+
+
+</div>
+                   <!-- CHAT -->
+                   <div class="chat-panel">
+
+
+                       <div class="chat-header">
+                           <div class="chat-avatar">✳</div>
+                           <div>
+                               <strong>CONVERSA CON ECOBOT</strong>
+                               <small>● Asistente ambiental disponible</small>
+                           </div>
+                           <button id="clearChat" class="clear-button">↻</button>
+                       </div>
+
+
+                       <div class="chat-context">
+                           ✧ Estoy aquí para ayudarte a cuidar nuestro planeta.
+                       </div>
+
+
+                       <div class="messages" id="messages">
+                           <div class="message bot-message">
+                               <div class="avatar">✳</div>
+                               <div class="message-content">
+                                   <small>ECOBOT · AHORA</small>
+                                   <div class="bubble">
+                                       ¡Hola! 🌱 Soy ECOBOT. Puedo ayudarte a separar residuos, ahorrar agua y energía y aprender hábitos sostenibles. ¿Qué te gustaría consultar?
+                                   </div>
+                               </div>
+                           </div>
+                       </div>
+
+
+                       <div id="typingIndicator" class="typing hidden">
+                           <span></span><span></span><span></span>
+                           <small>ECOBOT está analizando tu pregunta...</small>
+                       </div>
+
+
+                       <div class="suggestions">
+                           <p>✦ PUEDES PREGUNTARME</p>
+                           <div id="suggestionList">
+                               <button data-question="¿Cómo separo los residuos en casa?">♻ Separar residuos</button>
+                               <button data-question="¿Cómo puedo ahorrar agua?">💧 Ahorrar agua</button>
+                               <button data-question="¿Qué hago con las pilas usadas?">🔋 Pilas usadas</button>
+                           </div>
+                       </div>
+
+
+                       <form id="chatForm" class="chat-form">
+                        
+                           <input id="chatInput" type="text" placeholder="Escribe tu pregunta ambiental..." autocomplete="off">
+                           <button type="submit">➤</button>
+                       </form>
+
+
+                       <div id="autocomplete" class="autocomplete hidden"></div>
+
+
+                       <div class="chat-footer">
+                           <span>Las sugerencias aparecen mientras escribes</span>
+                           <span>NO COMPARTAS DATOS PERSONALES</span>
+                       </div>
+
+
+                   </div>
+
+
+               </div>
+
+
+               <div class="quick-cards">
+                   <div>
+                       <span class="green-icon">♻</span>
+                       <section>
+                           <strong>Aprende a separar</strong>
+                           <small>Identifica tus residuos.</small>
+                       </section>
+                       <button data-go="clasificar">Explorar ↗</button>
+                   </div>
+
+
+                   <div>
+                       <span class="blue-icon">⚡</span>
+                       <section>
+                           <strong>Activa un reto</strong>
+                           <small>Convierte consejos en hábitos.</small>
+                       </section>
+                       <button data-go="retos">Ver retos ↗</button>
+                   </div>
+
+
+                   <div>
+                       <span class="red-icon">◈</span>
+                       <section>
+                           <strong>Mide tu avance</strong>
+                           <small>Revisa tus acciones.</small>
+                       </section>
+                       <button data-go="impacto">Mi impacto ↗</button>
+                   </div>
+               </div>
+
+
+           </section>
+
+
+           <!-- CLASIFICADOR -->
+           <section class="page" id="page-clasificar">
+
+
+               <div class="page-heading">
+                   <div>
+                       <p class="eyebrow">APRENDE A SEPARAR</p>
+                       <h1>CLASIFICADOR <span>DE RESIDUOS</span></h1>
+                       <p>Escribe un residuo y descubre cómo disponerlo correctamente.</p>
+                   </div>
+                   <div class="heading-icon green-icon">♻</div>
+               </div>
+
+
+               <div class="two-columns">
+
+
+                   <div class="panel">
+                       <small class="panel-label">IDENTIFICACIÓN DE RESIDUOS</small>
+                       <h2>¿Qué residuo tienes?</h2>
+                       <p>Ingresa el nombre del residuo para recibir una orientación.</p>
+
+
+                       <form id="classifierForm">
+                           <label for="wasteInput">NOMBRE DEL RESIDUO</label>
+                           <div class="input-group">
+                               <input id="wasteInput" type="text" placeholder="Ej. botella plástica...">
+                               <button type="submit">CLASIFICAR ↗</button>
+                           </div>
+                       </form>
+
+
+                       <div class="examples">
+                           <button data-waste="botella plástica">Botella plástica</button>
+                           <button data-waste="cáscara de banano">Cáscara de banano</button>
+                           <button data-waste="pila">Pila</button>
+                       </div>
+
+
+                       <div id="classifierResult" class="result">
+                           <strong>Tu resultado aparecerá aquí.</strong>
+                           <p>Escribe un residuo para comenzar.</p>
+                       </div>
+                   </div>
+
+
+                   <div class="panel">
+                       <small class="panel-label">CÓDIGO DE COLORES · COLOMBIA</small>
+                       <h2>Conoce los contenedores</h2>
+
+
+                       <div class="bin">
+                           <span class="bin-white">♻</span>
+                           <div><strong>Blanco</strong><p>Plástico, vidrio, metales, papel y cartón limpios y secos.</p></div>
+                       </div>
+
+
+                       <div class="bin">
+                           <span class="bin-black">▤</span>
+                           <div><strong>Negro</strong><p>Residuos no aprovechables y materiales contaminados.</p></div>
+                       </div>
+
+
+                       <div class="bin">
+                           <span class="bin-green">♧</span>
+                           <div><strong>Verde</strong><p>Residuos orgánicos aprovechables.</p></div>
+                       </div>
+
+
+                       <div class="warning">Los residuos peligrosos y especiales necesitan rutas de recolección específicas.</div>
+                   </div>
+
+
+               </div>
+
+
+           </section>
+
+
+           <!-- RETOS -->
+           <section class="page" id="page-retos">
+
+
+               <div class="page-heading">
+                   <div>
+                       <p class="eyebrow">PEQUEÑAS ACCIONES, GRANDES CAMBIOS</p>
+                       <h1>RETOS <span>ECOLÓGICOS</span></h1>
+                       <p>Completa actividades y suma puntos para tu progreso ambiental.</p>
+                   </div>
+                   <div class="heading-icon blue-icon">⚡</div>
+               </div>
+
+
+               <div class="challenge-summary">
+                   <div><small>PUNTOS ACUMULADOS</small><strong id="challengePoints">0 PTS</strong></div>
+                   <div class="progress-area">
+                       <div><small>PROGRESO DE RETOS</small><span id="challengeProgressText">0 de 6 completados</span></div>
+                       <div class="progress-track"><span id="challengeProgressBar"></span></div>
+                   </div>
+                     <div class="challenge-actions">
+                      <button id="resetChallenges" class="danger-button">
+                      ↻ REINICIAR RETOS
+                        </button>
+                  </div>
+               </div>
+
+
+               <div class="challenge-grid" id="challengeGrid">
+
+
+                   <article class="challenge-card">
+                       <span class="challenge-icon green-icon">💧</span>
+                       <small>AGUA</small>
+                       <h3>Cierra la llave</h3>
+                       <p>Cierra la llave mientras te cepillas los dientes.</p>
+                       <div><b>+20 PTS</b><button data-challenge="agua">Completar reto +</button></div>
+                   </article>
+
+
+                   <article class="challenge-card">
+                       <span class="challenge-icon blue-icon">♻</span>
+                       <small>RECICLAJE</small>
+                       <h3>Separa tus residuos</h3>
+                       <p>Separa correctamente los residuos de tu hogar.</p>
+                       <div><b>+30 PTS</b><button data-challenge="reciclaje">Completar reto +</button></div>
+                   </article>
+
+
+                   <article class="challenge-card">
+                       <span class="challenge-icon red-icon">💡</span>
+                       <small>ENERGÍA</small>
+                       <h3>Apaga las luces</h3>
+                       <p>Apaga las luces y equipos que no estés usando.</p>
+                       <div><b>+20 PTS</b><button data-challenge="energia">Completar reto +</button></div>
+                   </article>
+
+
+                   <article class="challenge-card">
+                       <span class="challenge-icon green-icon">🥤</span>
+                       <small>CONSUMO</small>
+                       <h3>Usa una botella reutilizable</h3>
+                       <p>Evita comprar una botella plástica de un solo uso.</p>
+                       <div><b>+25 PTS</b><button data-challenge="botella">Completar reto +</button></div>
+                   </article>
+
+
+                   <article class="challenge-card">
+                       <span class="challenge-icon blue-icon">🚶</span>
+                       <small>MOVILIDAD</small>
+                       <h3>Camina un trayecto</h3>
+                       <p>Si es posible, realiza un trayecto corto caminando.</p>
+                       <div><b>+25 PTS</b><button data-challenge="caminar">Completar reto +</button></div>
+                   </article>
+
+
+                   <article class="challenge-card">
+                       <span class="challenge-icon red-icon">🌱</span>
+                       <small>NATURALEZA</small>
+                       <h3>Cuida una planta</h3>
+                       <p>Riega o cuida una planta.</p>
+                       <div><b>+30 PTS</b><button data-challenge="planta">Completar reto +</button></div>
+                   </article>
+
+
+               </div>
+
+
+           </section>
+
+
+           <!-- IMPACTO -->
+           <section class="page" id="page-impacto">
+
+
+               <div class="page-heading">
+                   <div>
+                       <p class="eyebrow">CADA ACCIÓN CUENTA</p>
+                       <h1>MI <span>IMPACTO</span></h1>
+                       <p>Consulta tus acciones y el progreso conseguido.</p>
+                   </div>
+                   <div class="heading-icon red-icon">◈</div>
+               </div>
+
+
+               <div class="impact-banner">
+                   <div>
+                       <small>TU HUELLA DE ACCIONES</small>
+                       <h2>Vas construyendo<br>un futuro <span>más verde.</span></h2>
+                       <p>Este indicador muestra tu participación en ECOBOT. No es una medición científica de tu huella ambiental.</p>
+                   </div>
+                   <div class="impact-circle" id="impactRing">
+                       <strong id="impactPercent">0%</strong>
+                       <small>RETOS<br>COMPLETADOS</small>
+                   </div>
+               </div>
+
+
+               <div class="impact-stats">
+                   <div><small>PUNTOS GANADOS</small><strong id="impactPoints">0</strong><span>Por tus retos completados</span></div>
+                   <div><small>RETOS COMPLETADOS</small><strong id="impactChallenges">0</strong><span>Acciones registradas</span></div>
+                   <div><small>ACCIONES DISPONIBLES</small><strong id="impactRemaining">6</strong><span>Retos por realizar</span></div>
+               </div>
+
+
+               <div class="panel">
+                   <small class="panel-label">TU ACTIVIDAD</small>
+                   <h2>Historial de progreso</h2>
+                   <div id="impactHistory" class="history">Todavía no has completado retos.</div>
+               </div>
+
+
+           </section>
+
+
+           <!-- IA RESPONSABLE -->
+           <section class="page" id="page-responsable">
+
+
+               <div class="page-heading">
+                   <div>
+                       <p class="eyebrow">TRANSPARENCIA Y CONFIANZA</p>
+                       <h1>IA <span>RESPONSABLE</span></h1>
+                       <p>Conoce cómo funciona esta demostración y cuáles son sus límites.</p>
+                   </div>
+                   <div class="heading-icon green-icon">◇</div>
+               </div>
+
+
+               <div class="responsible-banner">
+                   <span>✓</span>
+                   <div>
+                       <strong>La tecnología debe ayudar con responsabilidad.</strong>
+                       <p>ECOBOT ofrece orientación educativa. Sus respuestas están programadas y no representan una consulta en tiempo real a una IA externa.</p>
+                   </div>
+               </div>
+
+
+               <div class="responsible-grid">
+                   <article class="panel">
+                       <span class="blue-icon">◉</span>
+                       <small>01 / PRIVACIDAD</small>
+                       <h3>Protección de datos</h3>
+                       <p>No compartas nombres completos, direcciones, contraseñas ni documentos personales.</p>
+                       <a href="https://www.sic.gov.co/tema/proteccion-de-datos-personales" target="_blank">Consultar protección de datos ↗</a>
+                   </article>
+
+
+                   <article class="panel">
+                       <span class="red-icon">⚖</span>
+                       <small>02 / SESGOS</small>
+                       <h3>Respuestas justas</h3>
+                       <p>Las recomendaciones deben basarse en la situación y no en características personales irrelevantes.</p>
+                       <a href="https://www.unesco.org/es/artificial-intelligence/recommendation-ethics" target="_blank">Ética de la IA - UNESCO ↗</a>
+                   </article>
+
+
+                   <article class="panel">
+                       <span class="green-icon">ⓘ</span>
+                       <small>03 / EXPLICABILIDAD</small>
+                       <h3>Fuentes visibles</h3>
+                       <p>Las respuestas incluyen referencias para ampliar la información. No significa que se consulten en vivo.</p>
+                       <a href="https://www.minambiente.gov.co/" target="_blank">Ministerio de Ambiente ↗</a>
+                   </article>
+
+
+                   <article class="panel">
+                       <span class="blue-icon">✋</span>
+                       <small>04 / CONSENTIMIENTO</small>
+                       <h3>Uso transparente</h3>
+                       <p>Debes saber cuándo interactúas con un sistema automatizado. ECOBOT es una demostración educativa.</p>
+                       <a href="https://www.mintic.gov.co/" target="_blank">Ministerio TIC ↗</a>
+                   </article>
+
+
+                   <article class="panel">
+                       <span class="red-icon">⚠</span>
+                       <small>05 / ALTO IMPACTO</small>
+                       <h3>Decisiones importantes</h3>
+                       <p>ECOBOT no toma decisiones médicas, legales, financieras, educativas ni de seguridad.</p>
+                   </article>
+
+
+                   <article class="panel">
+                       <span class="green-icon">↗</span>
+                       <small>06 / LIMITACIONES</small>
+                       <h3>Alcance de esta versión</h3>
+                       <p>El chat usa respuestas programadas. No tiene conexión con APIs, bases de datos ni navegación automática.</p>
+                   </article>
+               </div>
+
+
+           </section>
+
+
+           <!-- CONFIGURACIÓN -->
+           <section class="page" id="page-configuracion">
+
+
+               <div class="page-heading">
+                   <div>
+                       <p class="eyebrow">PERSONALIZA TU EXPERIENCIA</p>
+                       <h1>CONFIGURA <span>ECOBOT</span></h1>
+                       <p>Administra las preferencias de esta plataforma.</p>
+                   </div>
+                   <div class="heading-icon blue-icon">⚙</div>
+               </div>
+
+
+               <div class="two-columns">
+
+
+                   <div class="panel">
+                       <small class="panel-label">PREFERENCIAS</small>
+                       <h2>Experiencia de usuario</h2>
+
+
+                       <div class="setting-row">
+                           <div><strong>Animaciones</strong><p>Activa o desactiva los efectos visuales.</p></div>
+                           <label class="switch"><input type="checkbox" id="animationToggle" checked><span></span></label>
+                       </div>
+
+
+                       <div class="setting-row">
+                           <div><strong>Sonidos</strong><p>Preferencia de demostración; no reproduce audio.</p></div>
+                           <label class="switch"><input type="checkbox" id="soundToggle"><span></span></label>
+                       </div>
+
+
+                       <div class="setting-row">
+                           <div><strong>Aviso de privacidad</strong><p>Muestra el recordatorio de privacidad.</p></div>
+                           <label class="switch"><input type="checkbox" id="privacyToggle" checked><span></span></label>
+                       </div>
+                   </div>
+
+
+                   <div class="panel data-panel">
+                       <small class="panel-label">DATOS LOCALES</small>
+                       <h2>Tu progreso está en este navegador</h2>
+                       <p>Los retos y preferencias se guardan localmente. No se envían a un servidor.</p>
+                       <button id="resetProgress" class="danger-button">↻ RESTABLECER PROGRESO</button>
+                   </div>
+
+
+               </div>
+           </section>
+
+
+       </div>
+
+
+       <footer class="footer">
+           © 2026 ECOBOT · DEMOSTRACIÓN EDUCATIVA
+           <span>DISEÑADO PARA UN FUTURO MÁS SOSTENIBLE ✳</span>
+       </footer>
+
+
+   </main>
+
+
+</div>
+
+
+<div id="toast" class="toast"></div>
+
+
+<script src="js/app.js"></script>
+</body>
+</html>
+
+
+
