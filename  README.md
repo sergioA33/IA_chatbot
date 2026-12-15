@@ -17,6 +17,24 @@ Promover la educación ambiental a través de una herramienta digital que facili
 - IA responsable: presenta información sobre privacidad, transparencia, sesgos y limitaciones del sistema.
 - Configuración: permite modificar algunas opciones de la aplicación.
 
+
+## Evidencias del proyecto
+
+Las evidencias del funcionamiento de ECOBOT se encuentran en la carpeta `evidencias/` dentro del repositorio.
+
+Esta carpeta contiene capturas de pantalla que permiten comprobar las funcionalidades implementadas y los requisitos de la entrega.
+
+### Evidencias incluidas
+
+- `01-inicio.png`: pantalla principal de ECOBOT.
+- `02-chat-cargando.png`: estado de carga del chat.
+- `03-chat-respuesta.png`: ejemplo de respuesta con fuentes de información.
+- `04-chat-error.png`: estado de error del chat.
+- `05-aviso-limitaciones.png`: aviso sobre las limitaciones del sistema.
+- `06-orientacion-humana.png`: enlace de orientación oficial al Ministerio de Ambiente.
+- `07-prueba-equipo.png`: evidencia de la prueba realizada con otro equipo.
+Las capturas documentan el funcionamiento y la experiencia de uso del prototipo.
+
 ## Tecnologías utilizadas
 
 - HTML5: estructura del sitio web.
@@ -25,20 +43,27 @@ Promover la educación ambiental a través de una herramienta digital que facili
 - LocalStorage: almacenamiento de información en el navegador.
 
 ## Estructura del proyecto
-
-```text
 ECOBOT/
 │
 ├── index.html
 │
 ├── css/
 │   └── style.css
-│
+
+
+├── evidencias/
+│   ├── 01-inicio.png
+    ├── 02-chat-cargando.png
+    ├── 03-chat-respuesta.png
+    ├── 04-chat-respuesta.png
+    ├── 05-chat-error.png
+    ├── 06-aviso-limitaciones.png
+    └── 07-orientacion-humana.png
+
 ├── js/
 │   └── app.js
 │
 └── README.md
-```
 
 ## Instalación y ejecución
 
@@ -83,4 +108,4 @@ Proyecto desarrollado como parte del proceso de formación en programación e in
 [Hahttps://sergioa33.github.io/IA_chatbot/]
 
 ##repositorio
-(hthttps://github.com/sergioA33/IA_chatbot.git)
+[hthttps://github.com/sergioA33/IA_chatbot.git]
