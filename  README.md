@@ -49,8 +49,8 @@ ECOBOT/
 │
 ├── css/
 │   └── style.css
-
-
+|
+|
 ├── evidencias/
 │   ├── 01-inicio.png
     ├── 02-chat-cargando.png
@@ -59,7 +59,7 @@ ECOBOT/
     ├── 05-chat-error.png
     ├── 06-aviso-limitaciones.png
     └── 07-orientacion-humana.png
-
+|
 ├── js/
 │   └── app.js
 │
