@@ -812,55 +812,58 @@ function getResponse(question) {
 ========================================== */
 
 
+
 function sendQuestion(question) {
 
+    const text = question.trim();
 
-   const text = question.trim();
+    if (!text) return;
 
+    const chatInput = $("#chatInput");
 
-   if (!text) return;
+    addMessage(text, "user");
 
+    if (chatInput) {
+        chatInput.value = "";
+        chatInput.disabled = true;
+    }
 
-   const chatInput = $("#chatInput");
+    $("#autocomplete")?.classList.add("hidden");
+    $("#typingIndicator")?.classList.remove("hidden");
 
+    // SIMULAR TIEMPO DE RESPUESTA
+    setTimeout(() => {
 
-   addMessage(text, "user");
+        try {
 
+            const response = getResponse(text);
 
-   if (chatInput) {
-       chatInput.value = "";
-       chatInput.disabled = true;
-   }
+            if (!response || !response.summary) {
+                throw new Error("No se pudo generar la respuesta");
+            }
 
+            $("#typingIndicator")?.classList.add("hidden");
 
-   $("#autocomplete")?.classList.add("hidden");
+            addMessage(response, "bot");
 
+        } catch (error) {
 
-   $("#typingIndicator")?.classList.remove("hidden");
+            $("#typingIndicator")?.classList.add("hidden");
 
+            addMessage({
+                summary: "Lo siento, ocurrió un error y no pude procesar tu pregunta.",
+                importance: "Intenta nuevamente. Si el problema continúa, puedes consultar una fuente ambiental confiable.",
+                sources: []
+            }, "bot");
 
-   /* SIMULAR TIEMPO DE RESPUESTA */
+        }
 
+        if (chatInput) {
+            chatInput.disabled = false;
+            chatInput.focus();
+        }
 
-   setTimeout(() => {
-
-
-       const response = getResponse(text);
-
-
-       $("#typingIndicator")?.classList.add("hidden");
-
-
-       addMessage(response, "bot");
-
-
-       if (chatInput) {
-           chatInput.disabled = false;
-           chatInput.focus();
-       }
-
-
-   }, 1000);
+    }, 1000);
 }
 
 

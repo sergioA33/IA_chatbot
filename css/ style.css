@@ -2533,3 +2533,50 @@ body.no-animations *:after {
     background: #ff5364;
     color: white;
 }
+
+
+/* AVISO DE LIMITACIONES */
+
+.chat-limit-notice {
+    margin: 10px 16px;
+    padding: 12px;
+    background: #172b32;
+    border: 1px solid #527b69;
+    border-radius: 10px;
+}
+
+.chat-limit-notice strong {
+    color: var(--green);
+    font-size: 10px;
+}
+
+.chat-limit-notice p {
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.5;
+    margin-top: 5px;
+}
+
+/* AYUDA HUMANA */
+
+.human-help {
+    margin: 8px 16px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 10px;
+}
+
+.human-help span {
+    color: var(--muted);
+}
+
+.human-help a {
+    color: var(--green);
+    text-decoration: none;
+}
+
+.human-help a:hover {
+    text-decoration: underline;
+}
