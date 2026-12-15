@@ -104,8 +104,35 @@ Su objetivo es demostrar una plataforma interactiva de orientación ambiental y 
 ## Autor
 Proyecto desarrollado como parte del proceso de formación en programación e inteligencia artificial.
 
-## Ver proyecto
-[Hahttps://sergioa33.github.io/IA_chatbot/]
 
-##repositorio
-[hthttps://github.com/sergioA33/IA_chatbot.git]
+## Pruebas y mejoras realizadas
+
+Se realizo una prueba de ECOBOT con otro equipo para conocer su opinion y comprobar si la pagina era facil de utilizar.
+
+Durante la prueba, los participantes pudieron ingresar a la pagina, realizar preguntas en el chat, revisar las respuestas y sus fuentes de informacion, probar la clasificacion de residuos y explorar las demas secciones.
+
+### Comentarios recibidos
+
+El equipo compartio sus opiniones sobre el diseño, la navegacion y el funcionamiento de ECOBOT. Sus observaciones permitieron identificar aspectos que podian mejorar para ofrecer una experiencia mas clara y sencilla.
+
+### Mejoras realizadas
+
+Despues de revisar los comentarios y probar el funcionamiento de la aplicacion, se trabajaron los siguientes aspectos:
+
+- Se agrego un aviso visible para explicar que ECOBOT utiliza respuestas programadas y no consulta informacion en tiempo real.
+- Se incorporo una opcion para consultar el sitio oficial del Ministerio de Ambiente cuando el usuario necesita orientacion.
+- Se agrego un manejo de errores para informar al usuario cuando no se puede procesar una pregunta.
+- Se organizaron las evidencias del proyecto en una carpeta para facilitar su revision.
+
+### Conclusion
+
+La prueba permitio revisar el proyecto desde el punto de vista de otros usuarios y reconocer la importancia de crear una aplicacion facil de entender y utilizar. Tambien permitio trabajar en mejoras relacionadas con la informacion, la orientacion al usuario y la transparencia sobre las limitaciones de ECOBOT.
+
+## Ver proyecto
+
+[Ingresar a ECOBOT](https://sergioa33.github.io/IA_chatbot/)
+
+## Repositorio
+
+[Ver codigo fuente en GitHub](https://github.com/sergioA33/IA_chatbot)
+
