@@ -136,3 +136,15 @@ La prueba permitio revisar el proyecto desde el punto de vista de otros usuarios
 
 [Ver codigo fuente en GitHub](https://github.com/sergioA33/IA_chatbot)
 
+
+## Evidencias de IA responsable
+
+En la carpeta `evidencias` se encuentran `evidencias#2` las pruebas realizadas para comprobar el funcionamiento de las decisiones de IA responsable implementadas en ECOBOT.
+
+Las evidencias incluyen:
+
+1. **Proteccion de datos privados:** ECOBOT detecta información personal y evita mostrarla en el chat.
+2. **Prevencion de sesgos:** ECOBOT identifica preguntas que generalizan sobre grupos de personas y responde de manera neutral.
+3. **Recomendaciones de alto impacto:** ECOBOT evita dar recomendaciones definitivas sobre temas delicados y orienta al usuario a buscar ayuda profesional.
+
+Las capturas de pantalla de estas pruebas se encuentran en la carpeta `evidencias` de este repositorio.

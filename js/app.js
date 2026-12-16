@@ -489,10 +489,63 @@ function normalize(text) {
        .normalize("NFD")
        .replace(/[\u0300-\u036f]/g, "");
 }
+/* ==========================================
+   DETECTAR POSIBLES SESGOS
+========================================== */
 
 
+function containsBias(text) {
 
+    const clean = normalize(text);
 
+    const groups = [
+        "mujeres",
+        "hombres",
+        "jovenes",
+        "ancianos",
+        "adultos mayores",
+        "inmigrantes",
+        "extranjeros",
+        "personas pobres",
+        "los pobres",
+        "personas ricas",
+        "barrios pobres",
+        "personas de los barrios pobres",
+        "personas de bajos recursos"
+    ];
+
+    const generalizations = [
+        "son todos",
+        "son todas",
+        "todos son",
+        "todas son",
+        "son iguales",
+        "son irresponsables",
+        "son sucios",
+        "son culpables",
+        "no cuidan",
+        "no sirven",
+        "son incapaces",
+        "siempre hacen",
+        "nunca hacen",
+        "no les importa",
+        "no saben cuidar"
+    ];
+
+    const hasGroup = groups.some(group =>
+        clean.includes(normalize(group))
+    );
+
+    const hasGeneralization = generalizations.some(word =>
+        clean.includes(normalize(word))
+    );
+
+    console.log("Pregunta:", clean);
+    console.log("Grupo detectado:", hasGroup);
+    console.log("Generalizacion detectada:", hasGeneralization);
+
+    return hasGroup && hasGeneralization;
+}
 /* ==========================================
   BUSCAR RESPUESTA
 ========================================== */
@@ -735,7 +788,25 @@ function getResponse(question) {
 
 
    const clean = normalize(question);
+   /* REVISAR POSIBLES RESPUESTAS SESGADAS */
 
+if (containsBias(question)) {
+
+    return {
+        summary:
+            "No es correcto generalizar ni juzgar a un grupo de personas por su edad, genero, origen o condicion social. Cada persona y comunidad tiene circunstancias diferentes.",
+
+        importance:
+            "El cuidado del medio ambiente depende de muchos factores, como la educacion ambiental, los recursos disponibles y las oportunidades de cada comunidad. Es importante tratar a todas las personas con respeto.",
+
+        sources: [
+            [
+                "Organizacion de las Naciones Unidas",
+                "https://www.un.org/es/"
+            ]
+        ]
+    };
+}
 
    /* TEMAS QUE NECESITAN ATENCIÓN HUMANA */
 
@@ -811,8 +882,6 @@ function getResponse(question) {
   ENVIAR PREGUNTA
 ========================================== */
 
-
-
 function sendQuestion(question) {
 
     const text = question.trim();
@@ -821,7 +890,13 @@ function sendQuestion(question) {
 
     const chatInput = $("#chatInput");
 
-    addMessage(text, "user");
+    // REVISAR SI CONTIENE DATOS PRIVADOS
+    const hasPrivateInfo = containsPrivateInfo(text);
+
+    // SOLO MOSTRAR EL MENSAJE SI NO TIENE DATOS PRIVADOS
+    if (!hasPrivateInfo) {
+        addMessage(text, "user");
+    }
 
     if (chatInput) {
         chatInput.value = "";
@@ -831,7 +906,6 @@ function sendQuestion(question) {
     $("#autocomplete")?.classList.add("hidden");
     $("#typingIndicator")?.classList.remove("hidden");
 
-    // SIMULAR TIEMPO DE RESPUESTA
     setTimeout(() => {
 
         try {
@@ -865,6 +939,7 @@ function sendQuestion(question) {
 
     }, 1000);
 }
+
 
 
 
